@@ -24,7 +24,7 @@ POST /user/signup
 }
 ```
 
-**Response Data** `200`
+**Response Data** `201`
 
 
 없음
