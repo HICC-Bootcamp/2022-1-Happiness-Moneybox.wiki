@@ -228,7 +228,7 @@ GET /previous/:year
 
 ### 글 조회
 ```
-GET /previous/year/:id
+GET /previous/:year/view/:id
 ```
 
 **Request Data**
@@ -239,32 +239,21 @@ GET /previous/year/:id
 
 **Response Data** `200`
 ```
-[
-   {
-      "_id": 글 번호, (int)
-      "title": 제목, (string)
-      "date": 날짜, (string)
-      "money": 액수, (int)
-      "userID": 글 작성자 ID (string)
-   },
-   . . . . . .
-]
+{
+   "_id": 글 번호, (int)
+   "title": 제목, (string)
+   "date": 날짜, (string)
+   "money": 액수, (int)
+   "userID": 글 작성자 ID (string)
+}
 ```
 ```
-[
-   {
-      "_id": 1
-      "title": "크리스마스 이브",
-      "date": "2019년 12월 24일",
-      "money": 10000,
-      "userID": "snow00"
-   },
-   {
-      "_id": 2
-      "title": "크리스마스",
-      "date": "2019년 12월 25일",
-      "money": 15000,
-      "userID": "snow00"
-   },
-]
+{
+   "_id": 2
+   "title": "생일파티",
+   "date": "2019년 11월 5일",
+   "money": 15000,
+   "userID": "snow00"
+},
+
 ```
