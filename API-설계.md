@@ -58,7 +58,7 @@ POST /user/login
 없음
 
 
-# 당해 연도 저금통(CRUD 게시판)
+# 당해 연도 저금통
 ### 글 목록 조회
 ```
 GET /posts
@@ -164,7 +164,7 @@ DELETE /posts/:id
 없음
 
 
-# 디데이 당일 & 이전 연도 저금통(CRUD 게시판)
+# 디데이 당일 & 이전 연도 저금통
 ### 이전 연도 저금통 모음
 ```
 GET /previous
@@ -226,7 +226,7 @@ GET /previous/:year
 ```
 
 
-### 개별 글 조회
+### 글 조회
 ```
 GET /previous/year/:id
 ```
