@@ -1,5 +1,5 @@
 # 회원 관리
-## 회원 가입
+### 회원 가입
 ```
 POST /user/signup
 ```
@@ -21,7 +21,7 @@ POST /user/signup
 없음
 
 
-## 중복 아이디 체크
+### 중복 아이디 체크
 ```
 POST /user/signup/id_check
 ```
@@ -39,7 +39,7 @@ POST /user/signup/id_check
 없음
 
 
-## 로그인
+### 로그인
 ```
 POST /user/login
 ```
@@ -59,7 +59,7 @@ POST /user/login
 
 
 # 당해 연도 저금통(CRUD 게시판)
-## 글 목록 조회(내용 확인 불가)
+### 글 목록 조회(내용 확인 불가)
 ```
 GET /posts
 ```
@@ -103,7 +103,7 @@ GET /posts
 ```
 
 
-## 글 작성
+### 글 작성
 ```
 POST /posts
 ```
@@ -139,7 +139,7 @@ POST /posts
 없음
 
 
-## 글 삭제
+### 글 삭제
 ```
 DELETE /posts/:id
 ```
@@ -165,7 +165,7 @@ DELETE /posts/:id
 
 
 # 디데이 당일 & 이전 연도 저금통(CRUD 게시판)
-## 이전 저금통들 리스트 조회
+### 이전 저금통들 리스트 조회
 ```
 GET /previous
 ```
@@ -182,7 +182,7 @@ GET /previous
 없음
 
 
-## 글 목록 조회(내용 확인 가능)
+### 글 목록 조회(내용 확인 가능)
 ```
 GET /previous/:year
 ```
@@ -226,7 +226,7 @@ GET /previous/:year
 ```
 
 
-## 개별 글 조회
+### 개별 글 조회
 ```
 GET /previous/year/:id
 ```
