@@ -4,7 +4,6 @@
 POST /user/signup
 ```
 
-
 **Request Data**
 ```
 {
@@ -16,6 +15,42 @@ POST /user/signup
 }
 ```
 
+**Response Data** `200`
+
+
+없음
+
+
+## 중복 아이디 체크
+```
+POST /user/signup/id_check
+```
+
+**Request Data**
+```
+{
+   "userID": 사용자 ID, (string)
+}
+```
+
+**Response Data** `200`
+
+
+없음
+
+
+## 로그인
+```
+POST /user/login
+```
+
+**Request Data**
+```
+{
+   "id": 사용자 ID, (string)
+   "password": 비밀번호, (string)
+}
+```
 
 **Response Data** `200`
 
