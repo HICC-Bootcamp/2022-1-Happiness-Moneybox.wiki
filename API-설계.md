@@ -14,6 +14,15 @@ POST /user/signup
    "email": 이메일 (string)
 }
 ```
+```
+{
+   "userID": "snow00", (string)
+   "nickname": "Anna", (string)
+   "password": "qwer1234", (string)
+   "pwdchk": "qwer1234", (string)
+   "email": winter@naver.com (string)
+}
+```
 
 **Response Data** `200`
 
@@ -30,6 +39,11 @@ POST /user/signup/id_check
 ```
 {
    "userID": 사용자 ID (string)
+}
+```
+```
+{
+   "userID": "snow00" (string)
 }
 ```
 
@@ -49,6 +63,12 @@ POST /user/login
 {
    "id": 사용자 ID, (string)
    "password": 비밀번호 (string)
+}
+```
+```
+{
+   "id": "snow00", (string)
+   "password": "qwer1234" (string)
 }
 ```
 
@@ -245,6 +265,8 @@ GET /previous/:year/view/:id
    "date": 날짜, (string)
    "money": 액수, (int)
    "userID": 글 작성자 ID (string)
+   "text": 내용, (string)
+   "image": 사진 (string)
 }
 ```
 ```
@@ -254,6 +276,8 @@ GET /previous/:year/view/:id
    "date": "2019년 11월 5일",
    "money": 15000,
    "userID": "snow00"
+   "text": "받고 싶었던 선물을 받아서 좋았다.",
+   "image": "https://..."
 }
 
 ```
