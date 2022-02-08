@@ -3,9 +3,8 @@
 ```
 POST /user/signup
 ```
-
-
-****Request Data****
+<br/>
+**Request Data**
 ```
 {
    "userID": 사용자 ID, (string)
