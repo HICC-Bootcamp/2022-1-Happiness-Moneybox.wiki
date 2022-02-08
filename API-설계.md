@@ -11,7 +11,7 @@ Request Data
    "email" :이메일, (string)
 }
 ```
-Response Data
+Response Data `200`
 없음
 # 저금통(CRUD 게시판)
 ## 
