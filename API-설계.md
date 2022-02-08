@@ -59,7 +59,7 @@ POST /user/login
 
 
 # 당해 연도 저금통(CRUD 게시판)
-### 글 목록 조회(내용 확인 불가)
+### 글 목록 조회
 ```
 GET /posts
 ```
@@ -182,7 +182,7 @@ GET /previous
 없음
 
 
-### 글 목록 조회(내용 확인 가능)
+### 글 목록 조회
 ```
 GET /previous/:year
 ```
