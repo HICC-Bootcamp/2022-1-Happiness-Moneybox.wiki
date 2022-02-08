@@ -254,6 +254,6 @@ GET /previous/:year/view/:id
    "date": "2019년 11월 5일",
    "money": 15000,
    "userID": "snow00"
-},
+}
 
 ```
