@@ -3,7 +3,7 @@
 ```
 POST /user/signup
 ```
-<br/>
+
 **Request Data**
 ```
 {
