@@ -5,7 +5,7 @@ POST /user/signup
 ```
 
 
-Request Data
+**Request Data**
 ```
 {
    "userID": 사용자 ID, (string)
@@ -17,7 +17,7 @@ Request Data
 ```
 
 
-Response Data `200`
+**Response Data** `200`
 
 
 없음
