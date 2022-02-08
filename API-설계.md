@@ -4,6 +4,7 @@
 POST /user/signup
 ```
 
+
 **Request Data**
 ```
 {
