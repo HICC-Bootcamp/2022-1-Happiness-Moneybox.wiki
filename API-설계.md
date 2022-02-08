@@ -153,7 +153,7 @@ POST /posts
 ```
 
 
-**Response Data** `200`
+**Response Data** `201`
 
 
 없음
@@ -196,7 +196,7 @@ GET /previous
 없음
 
 
-**Response Data** `200`
+**Response Data** `204`
 
 
 없음
