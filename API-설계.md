@@ -1,6 +1,8 @@
 # 회원 관리
 ## 회원 가입
     POST /user/signup
+
+
 Request Data
 ```
 {
@@ -11,6 +13,8 @@ Request Data
    "email" :이메일, (string)
 }
 ```
+
+
 Response Data `200`
 
 
