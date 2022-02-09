@@ -165,20 +165,12 @@ DELETE /posts/:id
 ```
 
 **Request Data**
-```
-{
-   "_id": 글 번호, (int)
-   "userID": 글 작성자 ID (string)
-}
-```
-```
-{
-   "_id": 2, (int)
-   "userID": "snow00" (string)
-}
-```
 
-**Response Data** `200`
+
+없음
+
+
+**Response Data** `204`
 
 
 없음
