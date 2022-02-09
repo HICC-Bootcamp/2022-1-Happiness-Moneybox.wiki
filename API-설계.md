@@ -188,13 +188,13 @@ GET /previous
 없음
 
 
-**Response Data** `204`
+**Response Data** `200`
+```
+{
+   "count": 이전 연도 저금통 개수, (int)
+}
 
-
-없음
-
-
-### 글 목록 조회
+### 이전 연도 글 목록 조회
 ```
 GET /previous/:year
 ```
@@ -238,7 +238,7 @@ GET /previous/:year
 ```
 
 
-### 글 조회
+### 이전 연도 글 조회
 ```
 GET /previous/:year/view/:id
 ```
