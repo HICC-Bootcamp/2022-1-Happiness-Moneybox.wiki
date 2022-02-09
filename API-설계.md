@@ -176,7 +176,42 @@ DELETE /posts/:id
 없음
 
 
-# 디데이 당일 & 이전 연도 저금통
+### 글 조회
+```
+GET /posts/:id
+```
+
+**Request Data**
+
+
+없음
+
+
+**Response Data** `200`
+```
+{
+   "_id": 글 번호, (int)
+   "title": 제목, (string)
+   "date": 날짜, (string)
+   "money": 액수, (int)
+   "userID": 글 작성자 ID (string)
+   "text": 내용, (string)
+   "image": 사진 (string)
+}
+```
+```
+{
+   "id": 3,
+   "title": "연말파티",
+   "date": "2022년 12월 30일",
+   "money": 10000,
+   "userID": "snow00",
+   "text": "오랜만에 친구들과 모여 파티를 해서 재밌었다.",
+   "image": "https://..."
+}
+```
+
+# 이전 연도 저금통
 ### 이전 연도 저금통 모음
 ```
 GET /previous
@@ -192,6 +227,11 @@ GET /previous
 ```
 {
    "count": 이전 연도 저금통 개수, (int)
+}
+```
+```
+{
+   "count": 22
 }
 ```
 
