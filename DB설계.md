@@ -3,7 +3,7 @@
 |이름|데이터 타입|제약|관계|
 |-------|------|------|-------|
 |id|INT UNSIGNED|primary key|회원 고유번호|
-|userID|VARCHAR(20)|not null, unique|회원 ID|
+|userId|VARCHAR(20)|not null, unique|회원 ID|
 |nickname|VARCHAR(20)|primary key|회원 닉네임|
 |password|VARCHAR(255)|not null|회원 비밀번호|
 |email|VARCHAR(50)|not null|회원 email|
