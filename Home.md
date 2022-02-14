@@ -1,1 +1,2 @@
-Welcome to the 2022-1-Happiness-Moneybox wiki!
+- Node v16.13.2
+- MongoDB 4.4.12
