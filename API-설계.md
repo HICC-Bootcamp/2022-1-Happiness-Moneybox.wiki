@@ -1,7 +1,7 @@
 # 회원 관리
 ### 회원 가입
 ```
-POST /signup
+POST /auth/signup
 ```
 
 **Request Data**
@@ -32,7 +32,7 @@ POST /signup
 
 ### 중복 아이디 체크
 ```
-POST /signup/id-check
+POST /auth/signup/id-check
 ```
 
 **Request Data**
@@ -55,7 +55,7 @@ POST /signup/id-check
 
 ### 로그인
 ```
-POST /login
+POST /auth/login
 ```
 
 **Request Data**
